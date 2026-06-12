@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="background-blur">
+        <img class="bg-img" src="images/nebula_purple_1781274119342.png" alt="">
+    </div>
+
+    <div class="gallery-wrapper">
+        <header class="header">
+            <h1 class="glitch" data-text="Cosmic Wonders">Cosmic Wonders</h1>
+            <p>A Journey Through The Unknown</p>
+        </header>
+
+        <main class="main-display">
+            <div class="image-container">
+                <img class="displayed-img" src="images/nebula_purple_1781274119342.png" alt="A glowing nebula">
+                <div class="overlay"></div>
+            </div>
+
+            <div class="controls">
+                <div class="caption">A glowing nebula in deep space with rich purple, pink, and blue hues</div>
+                <button class="darken">
+                    <span class="btn-text">Darken</span>
+                    <span class="btn-icon">🌘</span>
+                </button>
+            </div>
+        </main>
+
+        <nav class="thumb-bar-container">
+            <div class="thumb-bar">
+                <!-- Images will be inserted here by JS -->
+            </div>
+        </nav>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
